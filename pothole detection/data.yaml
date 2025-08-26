@@ -1,0 +1,7 @@
+path: D:/mini project/pothole detection/datasets  # Root directory of dataset
+train: train/images  # Train images directory (relative to 'path')
+val: valid/images  # Validation images directory (relative to 'path')
+test: test/images  # ✅ Fixed "images" folder name
+
+nc: 1  # Number of classes
+names: ["pothole"]  # Class names

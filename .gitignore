@@ -1,0 +1,5 @@
+best_midas_poth.pth
+best_midas_pothole.pth
+
+*.pth
+*.pt
